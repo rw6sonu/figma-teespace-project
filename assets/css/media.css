@@ -1,0 +1,570 @@
+/* LARGE SCREEN FIX (1400px+)*/
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+   .feature .col-xl-4,
+  .feature1 .col-xl-4 {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+  .save-circle{
+        content: "";
+    white-space: pre;
+    position: absolute;
+    top: 30%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    width: 140px;
+    height: 140px;
+    background: #b77df5;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.2;
+    z-index: 5;
+    font-family: var(--bs-title-text);
+  }
+}
+
+/* LARGE SCREEN FIX (1200px+)*/
+@media (max-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+  .logocenter ul li {
+    display: none;
+  }
+
+  /* last button ko show karo */
+  .logocenter ul li:last-child {
+    display: block;
+  }
+  .items {
+    flex-wrap: wrap;
+    display: flex;
+    gap: 60px !important;
+    justify-content: center;
+    align-items: center;
+  }
+  .circle {
+    width: 190px;
+    height: 190px;
+    gap: 10px;
+  }
+
+  .collection {
+    display: flex;
+    justify-content: center !important;
+    flex-wrap: nowrap !important;
+    row-gap: 90px;
+  }
+  .feature {
+    max-width: auto;
+    gap: 30px;
+  }
+  .feature,
+  .feature1 {
+    max-width: auto;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .collection {
+    max-width: auto;
+    width: 100%;
+    height: 100%;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+  .timer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 40px;
+    font-weight: 500;
+    font-family: var(--bs-title-text);
+    color: #000;
+  }
+  .shop-content {
+    line-height: 0;
+  }
+  .shop-content a {
+    line-height: 20px;
+  }
+  .shop-content p {
+    margin: 10px;
+    line-height: 28px;
+  }
+}
+
+/* LAPTOP / SMALL DESKTOP (992px) */
+@media (max-width: 992px) {
+  /* Navbar */
+  .logocenter ul li {
+    display: none;
+  }
+
+  /* last button ko show karo */
+  .logocenter ul li:last-child {
+    display: block;
+  }
+
+  .hero-section .row {
+    flex-direction: row;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 300px;
+    height: 450px;
+    margin: auto;
+  }
+
+  .fe-square {
+    max-width: auto;
+  }
+  .feature,
+  .feature1 {
+    max-width: auto;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .content-title {
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 15px !important;
+  }
+  .hero-content {
+    text-align: left;
+  }
+  .rating-box {
+    margin-bottom: 15px !important;
+  }
+
+  .items {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .collection {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center;
+  }
+
+  .offer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .images-offer {
+    margin-top: 30px;
+  }
+
+  .shop {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .best-tshirt-section {
+    text-align: center;
+  }
+
+  .tshirt img {
+    position: relative;
+    width: 80%;
+    margin: auto;
+  }
+
+  .content-best p {
+    font-size: 34px;
+    line-height: 45px;
+  }
+  .feature,
+  .feature1 {
+    max-width: auto;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap !important;
+  }
+  .best-tshirt-section {
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .best-tshirt-section .row {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .tshirt,
+  .content-best {
+    width: 100%;
+  }
+
+  .tshirt img {
+    width: 75%;
+  }
+
+  .content-best p {
+    font-size: 36px;
+    line-height: 48px;
+  }
+
+  .content-best span {
+    font-size: 16px;
+  }
+
+  .best-btn {
+    margin: 10px;
+  }
+
+  .tshirt img {
+    display: none;
+  }
+  .best-tshirt-section .bottom-round {
+    display: none;
+  }
+  .best-tshirt-section .small-round {
+    right:0;
+  }
+
+  .content-best{
+    padding:0;
+  }
+}
+
+/*TABLET (768px)*/
+@media (max-width: 768px) {
+  .hero-content {
+    padding-top: 30px;
+  }
+
+  .content-title {
+    font-size: 20px !important;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+  .fe-square img {
+    max-width: auto;
+  }
+
+  .items {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center;
+    align-items: center;
+  }
+  .collection {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center;
+    justify-content: center !important;
+  }
+  .feature,
+  .feature1 {
+    max-width: auto;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .hero-section .row {
+    flex-direction: row;
+    text-align: center;
+  }
+  .hero-content {
+    margin: 20px auto;
+    display: inline-block;
+  }
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    margin: auto;
+  }
+
+  .items {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center ;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .fe-square {
+    text-align: center;
+  }
+
+  .timer span {
+    font-size: 18px;
+    padding: 5px;
+  }
+
+  .article-card h4 {
+    font-size: 16px;
+  }
+
+  footer .row {
+    text-align: center;
+  }
+
+  footer ul {
+    padding: 0;
+  }
+  .offer-section {
+    padding: 0;
+    margin: 0;
+    height: auto;
+  }
+  .timer {
+    display: flex;
+    gap: 12px;
+    font-size: 40px;
+    font-weight: 500;
+    font-family: var(--bs-title-text);
+    color: #000;
+  }
+  .btn-start1 {
+    padding: 0px 20px;
+    background-color: #2ebb77;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 56px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-family: var(--bs-title-text);
+  }
+  .images-offer {
+    max-width: auto;
+    margin: 0;
+  }
+  .best-tshirt-section {
+    padding: 80px 0;
+  }
+
+  .best-tshirt-section .row {
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .content-best p {
+    font-size: 40px;
+    line-height: 1.3;
+  }
+
+  .content-best span {
+    font-size: 16px;
+  }
+
+  .best-btn {
+    margin: 10px;
+  }
+
+  .big-round {
+    width: 220px;
+    height: 220px;
+  }
+
+  .bottom-round {
+    width: 150px;
+    height: 150px;
+  }
+  .shop-content {
+    padding: 10px;
+  }
+  .content-offer{
+      text-align: center;
+  }
+  .timer{
+    display: flex;
+    justify-content: center;
+  }
+ 
+}
+
+@media (max-width: 576px) {
+  .top-bar p {
+    font-size: 12px;
+    text-align: center;
+  }
+  .hero-buttons .btn-start , .btn-work{
+    padding:0;
+    text-align: center;
+  }
+
+  .content-title {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .fe-square img {
+    max-width: auto;
+    margin: 20px auto;
+  }
+  .items {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center;
+  }
+   .circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+  }
+  .collection {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center;
+    align-items: center;
+  }
+   .feature,
+  .feature1 {
+    max-width: auto;
+    gap: 30px;
+    display: flex;
+    justify-content: center !important;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .col-3 {
+    width: 100%;
+  }
+
+  .square img {
+    width: 100%;
+  }
+
+  .content-offer h2 {
+    font-size: 22px;
+  }
+
+  .content-offer h3 {
+    font-size: 14px;
+  }
+
+  .content-best p {
+    font-size: 24px;
+  }
+
+  .best-btn {
+    display: block;
+    margin: 10px auto;
+    width: 80%;
+    text-align: center;
+  }
+
+  .shop-card img {
+    width: 100%;
+  }
+
+  footer h3 {
+    margin-top: 20px;
+  }
+}
+
+/* EXTRA SMALL (400px) */
+@media (max-width: 400px) {
+  .top-bar p {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .content-title {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .fe-square img {
+    max-width: auto;
+  }
+  .items {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center;
+    gap:20px;
+  }
+  .collection {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .col-3 {
+    width: 100%;
+  }
+
+  .square img {
+    width: 100%;
+  }
+
+  .content-offer h2 {
+    font-size: 22px;
+  }
+
+  .content-offer h3 {
+    font-size: 14px;
+  }
+
+  .content-best p {
+    font-size: 24px;
+  }
+
+  .best-btn {
+    display: block;
+    margin: 10px auto;
+    width: 80%;
+    text-align: center;
+  }
+
+  .shop-card img {
+    width: 100%;
+  }
+
+  footer h3 {
+    margin-top: 20px;
+  }
+
+}
